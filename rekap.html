@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Recap | Laila Nur Farisa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .photo-card {
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .photo-card:hover {
+            transform: scale(1.03) translateY(-5px);
+            z-index: 10;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-b: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-[#fffafa] font-['Plus_Jakarta_Sans'] min-h-screen pb-20 overflow-x-hidden">
+
+    <div class="fixed top-[-5%] right-[-5%] w-72 h-72 bg-[#ffdad9] rounded-full blur-[120px] opacity-20 z-0"></div>
+    <div class="fixed bottom-[-5%] left-[-5%] w-96 h-96 bg-[#ffe4e1] rounded-full blur-[120px] opacity-15 z-0"></div>
+
+    <nav class="glass-nav sticky top-0 z-50 py-4 px-6 flex justify-center items-center gap-6 md:gap-10">
+        <a href="index.html" class="nav-link flex items-center gap-2 text-[10px] md:text-xs font-bold text-gray-400 hover:text-[#e87a90] transition-all tracking-widest uppercase">
+            <i class="fa-solid fa-house"></i> BERANDA
+        </a> 
+        <a href="cv.html" class="nav-link flex items-center gap-2 text-[10px] md:text-xs font-bold text-gray-400 hover:text-[#e87a90] transition-all tracking-widest uppercase">
+            <i class="fa-solid fa-file-lines"></i> KEMBALI KE CV
+        </a>
+    </nav>
+
+    <div class="max-w-7xl mx-auto mt-12 px-6 z-10 relative">
+        <header class="text-center mb-16">
+            <h1 class="text-5xl md:text-6xl font-bold text-[#e87a90] mb-4" style="font-family: 'Dancing Script', cursive;">Photo Recap</h1>
+            <p class="text-gray-400 text-xs tracking-[0.3em] uppercase font-bold tracking-widest">Memories & Moments</p>
+            <div class="h-1 w-20 bg-gradient-to-r from-[#ffb7b2] to-[#e87a90] mx-auto mt-5 rounded-full"></div>
+        </header>
+
+        <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.31 (1).jpeg" alt="Moment 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.32 (1).jpeg" alt="Moment 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.32 (2).jpeg" alt="Moment 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.32.jpeg" alt="Moment 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.33 (1).jpeg" alt="Moment 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.33.jpeg" alt="Moment 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.34 (1).jpeg" alt="Moment 7" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.34 (2).jpeg" alt="Moment 8" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.34.jpeg" alt="Moment 9" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+            <div class="photo-card relative group bg-white p-3 rounded-[2.2rem] shadow-xl border border-white">
+                <div class="overflow-hidden rounded-[1.8rem] h-80 bg-gray-100">
+                    <img src="WhatsApp Image 2026-04-05 at 13.07.35.jpeg" alt="Moment 10" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="mt-24 text-center">
+            <p class="text-[10px] font-bold text-gray-300 uppercase tracking-[0.5em]">&copy; 2026 LAILA NUR FARISA • MEMORIES</p>
+        </footer>
+    </div>
+
+</body>
+</html>

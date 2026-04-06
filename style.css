@@ -1,0 +1,211 @@
+/* style.css - Versi Interaktif dengan Ikon Web Modern */
+
+/* 1. Import Ikon & Font */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #ff5e78;
+    --secondary: #ffb7b2;
+    --bg-soft: #fff9f9;
+}
+
+body {
+    background-color: var(--bg-soft);
+    color: #444;
+}
+
+/* 2. Ikon pada Navigasi */
+.nav-link::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+/* Hapus ikon otomatis agar tidak double */
+.nav-link::before {
+    content: none !important;
+}
+
+/* Pastikan nav-link tidak punya dekorasi aneh */
+.nav-link {
+    text-decoration: none !important;
+}
+
+.nav-link:hover::before {
+    color: var(--primary);
+    transform: scale(1.2);
+}
+
+.nav-link.active {
+    background: var(--primary) !important;
+    color: white !important;
+    padding: 8px 20px !important;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(255, 94, 120, 0.3);
+}
+
+/* 3. Menambahkan Ikon Web di Judul Seksi */
+h2::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    margin-right: 12px;
+    color: var(--primary);
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Ikon spesifik per judul (berdasarkan urutan/teks) */
+.section:nth-of-type(1) h2::before { content: "\f0a1"; } /* Megaphone */
+.section:nth-of-type(2) h2::before { content: "\f02d"; } /* Book */
+.section:nth-of-type(3) h2::before { content: "\f005"; } /* Star */
+.section:nth-of-type(4) h2::before { content: "\f500"; } /* Users */
+
+/* Hover effect agar ikon berputar */
+.card-hover:hover h2::before {
+    transform: rotate(15deg) scale(1.2);
+}
+
+/* 4. Genre Pill dengan Ikon */
+li.px-6::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    content: "\f004"; /* Heart icon */
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+/* 5. Styling Card yang Lebih "Pop" */
+.card-hover {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    border-color: var(--secondary);
+    box-shadow: 0 20px 40px rgba(255, 183, 178, 0.2);
+}
+
+/* 6. Judul Utama dengan Animasi Glow */
+h1.text-[#e87a90] {
+    font-size: 3rem !important;
+    background: linear-gradient(45deg, #ff5e78, #ffb7b2, #ff5e78);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    to { background-position: 200% center; }
+}
+
+/* Menghilangkan Bullet Point Asli List agar lebih rapi */
+ul {
+    list-style-type: none !important;
+}
+
+/* Mempercantik Video */
+video {
+    border: 5px solid white;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    transition: 0.5s;
+}
+
+video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 45px rgba(255, 94, 120, 0.2);
+}
+
+/* style.css */
+
+/* 1. Menambahkan background utama dengan gradasi lembut */
+body {
+    background-color: #fff9f9; /* Pink sangat muda agar bersih */
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(255, 183, 178, 0.2) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(232, 122, 144, 0.1) 0px, transparent 50%);
+    background-attachment: fixed;
+    position: relative;
+}
+
+/* 2. Menambahkan elemen dekoratif melayang di latar belakang */
+body::before {
+    content: "";
+    position: fixed;
+    top: 10%;
+    left: -5%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 183, 178, 0.15);
+    filter: blur(80px);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    bottom: 5%;
+    right: -5%;
+    width: 400px;
+    height: 400px;
+    background: rgba(232, 122, 144, 0.1);
+    filter: blur(100px);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* 3. Membuat container utama sedikit transparan agar menyatu dengan BG */
+.max-w-4xl {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+/* 4. Mempercantik tampilan navigasi agar lebih interaktif */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #e87a90 !important;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #e87a90;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* 5. Styling tambahan untuk section agar terlihat seperti kartu modern */
+.section {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255, 183, 178, 0.1);
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(232, 122, 144, 0.1);
+}
